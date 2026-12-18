@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.git/
+tests/
+*.pdf
+*.md
+!README.md
+data/uploaded_demand.csv

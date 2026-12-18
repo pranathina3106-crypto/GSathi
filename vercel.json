@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node -e \"const fs=require('fs');const url=(process.env.GRIDSATHI_API_BASE_URL||'').trim();if(url){fs.writeFileSync('frontend/config.js','window.GRIDSATHI_CONFIG = { API_BASE_URL: '+JSON.stringify(url)+' };\\n');}\"",
+  "outputDirectory": "frontend",
+  "rewrites": [
+    {
+      "source": "/static/(.*)",
+      "destination": "/$1"
+    }
+  ]
+}

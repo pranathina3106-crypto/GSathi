@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GridSathi — AI Energy Forecasting &amp; Smart Coordination</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind Play CDN (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#040914',
+              900: '#070f20',
+              800: '#0d172b',
+              700: '#15223d',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="/static/styles.css" />
+
+  <!-- Pinned UMD CDN dependencies verified for React 18 + Recharts 2.12.7 -->
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/prop-types@15.8.1/prop-types.min.js"></script>
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/react-is@18.3.1/umd/react-is.production.min.js"></script>
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/recharts@2.12.7/umd/Recharts.js"></script>
+  <script crossorigin src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+</head>
+<body class="bg-[#060d1b] text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+  <div id="root">
+    <div class="min-h-screen flex items-center justify-center text-slate-400 font-sans text-sm">
+      Loading GridSathi Operations Cockpit...
+    </div>
+  </div>
+
+  <!-- Plain JS modules using htm + React.createElement (zero JSX, zero build step) -->
+  <script src="/static/config.js"></script>
+  <script src="/static/api.js"></script>
+  <script src="/static/components/Icons.js"></script>
+  <script src="/static/components/Shell.js"></script>
+  <script src="/static/pages/OverviewPage.js"></script>
+  <script src="/static/pages/ForecastPage.js"></script>
+  <script src="/static/pages/SchedulerPage.js"></script>
+  <script src="/static/pages/ScadaPage.js"></script>
+  <script src="/static/pages/GridPage.js"></script>
+  <script src="/static/pages/HealthPage.js"></script>
+  <script src="/static/pages/ResultsPage.js"></script>
+  <script src="/static/pages/PlaceholderPage.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

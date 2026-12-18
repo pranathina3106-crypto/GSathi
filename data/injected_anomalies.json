@@ -1,0 +1,100 @@
+[
+  {
+    "index": 1120,
+    "timestamp": "2025-02-16T16:00:00",
+    "excess_kw": 7.5,
+    "baseline_kw": 24.008,
+    "anomalous_load_kw": 31.508
+  },
+  {
+    "index": 2340,
+    "timestamp": "2025-04-08T12:00:00",
+    "excess_kw": 9.6,
+    "baseline_kw": 31.323,
+    "anomalous_load_kw": 40.923
+  },
+  {
+    "index": 3890,
+    "timestamp": "2025-06-12T02:00:00",
+    "excess_kw": 11.7,
+    "baseline_kw": 12.698,
+    "anomalous_load_kw": 24.398
+  },
+  {
+    "index": 5120,
+    "timestamp": "2025-08-02T08:00:00",
+    "excess_kw": 13.8,
+    "baseline_kw": 19.171,
+    "anomalous_load_kw": 32.971
+  },
+  {
+    "index": 7580,
+    "timestamp": "2025-11-12T20:00:00",
+    "excess_kw": 7.5,
+    "baseline_kw": 26.591,
+    "anomalous_load_kw": 34.091
+  },
+  {
+    "index": 7725,
+    "timestamp": "2025-11-18T21:00:00",
+    "excess_kw": 9.6,
+    "baseline_kw": 24.24,
+    "anomalous_load_kw": 33.84
+  },
+  {
+    "index": 7890,
+    "timestamp": "2025-11-25T18:00:00",
+    "excess_kw": 11.7,
+    "baseline_kw": 24.086,
+    "anomalous_load_kw": 35.786
+  },
+  {
+    "index": 8045,
+    "timestamp": "2025-12-02T05:00:00",
+    "excess_kw": 13.8,
+    "baseline_kw": 13.239,
+    "anomalous_load_kw": 27.039
+  },
+  {
+    "index": 8190,
+    "timestamp": "2025-12-08T06:00:00",
+    "excess_kw": 7.5,
+    "baseline_kw": 14.373,
+    "anomalous_load_kw": 21.873
+  },
+  {
+    "index": 8320,
+    "timestamp": "2025-12-13T16:00:00",
+    "excess_kw": 9.6,
+    "baseline_kw": 18.556,
+    "anomalous_load_kw": 28.156
+  },
+  {
+    "index": 8455,
+    "timestamp": "2025-12-19T07:00:00",
+    "excess_kw": 11.7,
+    "baseline_kw": 16.539,
+    "anomalous_load_kw": 28.239
+  },
+  {
+    "index": 8590,
+    "timestamp": "2025-12-24T22:00:00",
+    "excess_kw": 13.8,
+    "baseline_kw": 20.805,
+    "anomalous_load_kw": 34.605
+  },
+  {
+    "index": 8685,
+    "timestamp": "2025-12-28T21:00:00",
+    "excess_kw": 7.5,
+    "baseline_kw": 24.604,
+    "anomalous_load_kw": 32.104
+  },
+  {
+    "index": 8718,
+    "timestamp": "2025-12-30T06:00:00",
+    "excess_kw": 9.6,
+    "baseline_kw": 14.424,
+    "anomalous_load_kw": 24.024
+  }
+]

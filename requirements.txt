@@ -1,0 +1,18 @@
+# GridSathi Python 3.12 Runtime Dependencies
+# Verified via `pip check` on Python 3.12.10 (Windows Application Control compatible)
+# Note: scikit-learn and PyTorch are intentionally omitted from runtime imports;
+# MO-DQN and Isolation Forest are implemented in pure NumPy.
+
+fastapi==0.168.3
+uvicorn==0.58.0
+xgboost==3.4.1
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+pydantic==2.14.4
+starlette==1.10.0
+anyio==4.16.0
+h11==0.16.0
+click==8.5.1
+python-dateutil==4.0.0
+tzdata==2026.6

@@ -1,0 +1,64 @@
+:root {
+  --bg-deep: #060d1b;
+  --glass-bg: rgba(15, 23, 42, 0.72);
+  --glass-border: rgba(56, 189, 248, 0.14);
+  --glass-hover: rgba(34, 211, 238, 0.28);
+}
+
+body {
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(6, 182, 212, 0.12), transparent),
+    radial-gradient(ellipse 60% 45% at 88% 10%, rgba(16, 185, 129, 0.08), transparent);
+  min-height: 100vh;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 10px 30px -12px rgba(2, 6, 23, 0.75);
+}
+
+.glass-card-subtle {
+  background: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.cyan-glow {
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.18);
+}
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gsPulseBar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
+.gs-loading-bar {
+  animation: gsPulseBar 1.2s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.7);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.55);
+}
